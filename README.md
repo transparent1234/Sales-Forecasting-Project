@@ -108,7 +108,7 @@ This project helps companies:
 
 ## Author
 
-Your Name
+Vinay Panyala
 
 Aspiring Data Scientist | Python | SQL | Machine Learning | Data Analytics
 
